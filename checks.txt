@@ -1,0 +1,19 @@
+List length >= 2731, distinct probability >= 2730/2731
+Diagonal coefficients <= 24751/8193 and 8251/2731, both <= 303/100
+Retention given distinct indices >= 270269/273000 >= 989/1000
+Checked 6 vertices of the normalized parameter domain
+Single-entry loss / z <= 5209/400 <= 13.1
+Weighted sum of pair deficits / z <= 1903/100
+Each retained mean j / z <= 27200/989 <= 28
+Sum of retained mean a / z <= 5197093/269997 <= 20
+Nested row comparisons 15136
+Admissible adjacent profiles with parameters 12668
+Admissible diagonal profiles with parameters 13650
+Small grids passing the overlap tests 144
+Threshold samples 10100
+All local checks and negative controls passed.
+Endpoint checks for split costs and pair comparison 12
+Fourth-edge integer profiles 176841
+Triple-omission profiles 12995
+At r = 27501 k - 2, the new bound saves ceil(34500 k / 200001).
+Final contradiction: floor(t/3) > 1728 z.
